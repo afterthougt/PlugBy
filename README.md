@@ -43,6 +43,13 @@ PlugBy answers exactly that.
 
 ## Install
 
+### Homebrew
+```bash
+brew install --cask --no-quarantine afterthougt/tap/plugby
+```
+
+> `--no-quarantine` avoids the macOS Gatekeeper warning since the release build isn't notarized yet.
+
 ### Download
 Grab `PlugBy.zip` from [Releases](../../releases), unzip, move `PlugBy.app` to Applications.
 

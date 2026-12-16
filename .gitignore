@@ -1,0 +1,7 @@
+build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+.claude/settings.local.json
+.handoff/
